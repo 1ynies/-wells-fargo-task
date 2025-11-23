@@ -1,4 +1,6 @@
 # Wells Fargo Job Simulation - Task 2
+<img width="737" height="225" alt="Screenshot from 2025-11-23 00-51-32" src="https://github.com/user-attachments/assets/ceac2081-1d29-4a9a-a653-3ee11a7b1839" />
+
 
 ## Project Overview
 This project is part of Wells Fargo's software engineering job simulation program by Forage. The main objective is to implement a data model using Java and the Spring framework. Specifically, you implement the entities and their relationships as per a provided data model within a starter Spring application.
